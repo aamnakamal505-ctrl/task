@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Project - Home</title>
+    <title>Home - My Project</title>
 
     <style>
         * {
@@ -37,6 +37,10 @@
             font-size: 17px;
         }
 
+        nav a:hover {
+            color: orange;
+        }
+
         .home {
             display: flex;
             align-items: center;
@@ -56,16 +60,16 @@
             margin-bottom: 20px;
         }
 
+        .content h2 {
+            color: #e67e22;
+            margin-bottom: 20px;
+        }
+
         .content p {
             color: #555;
             font-size: 17px;
             line-height: 1.7;
             margin-bottom: 25px;
-        }
-
-        .content h2 {
-            color: #e67e22;
-            margin-bottom: 20px;
         }
 
         button {
@@ -75,7 +79,6 @@
             border: none;
             border-radius: 5px;
             cursor: pointer;
-            font-size: 16px;
         }
 
         button:hover {
@@ -94,6 +97,7 @@
             color: white;
             text-align: center;
             padding: 20px;
+            margin-top: 30px;
         }
     </style>
 </head>
@@ -116,6 +120,7 @@
     <section class="home">
 
         <div class="content">
+
             <h1>Welcome To My Project</h1>
 
             <h2>Hello World!</h2>
@@ -124,12 +129,14 @@
                 Lorem ipsum dolor sit amet, consectetur
                 adipisicing elit. Nobis, pariatur nostrum
                 perferendis magni laborum autem asperiores
-                maiores natus doloremque vitae.
+                maiores natus doloremque vitae, voluptates
+                libero nesciunt rem quos aliquam? Velit maxime nulla natus.
             </p>
 
             <button onclick="alert('Welcome to My Project!')">
                 Explore More
             </button>
+
         </div>
 
         <img

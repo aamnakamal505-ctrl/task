@@ -4,19 +4,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home - My Project</title>
+    <title>Welcome - My Project</title>
 
     <style>
         body {
             margin: 0;
             font-family: Arial, sans-serif;
             background-color: #f4f6f9;
+            text-align: center;
         }
 
-        nav {
-            background-color: #243b55;
-            padding: 20px;
-            text-align: center;
+        .container {
+            padding: 120px 20px;
+        }
+
+        h1 {
+            color: #243b55;
+            font-size: 45px;
+        }
+
+        p {
+            color: #555;
+            font-size: 18px;
+            margin: 25px;
         }
 
         .home-btn {
@@ -24,100 +34,30 @@
             background-color: #e67e22;
             color: white;
             text-decoration: none;
-            padding: 12px 30px;
+            padding: 15px 35px;
             border-radius: 6px;
             font-size: 18px;
         }
 
         .home-btn:hover {
-            background-color: #d35400;
-        }
-
-        .content {
-            text-align: center;
-            padding: 40px 20px;
-        }
-
-        h1 {
-            color: #243b55;
-            font-size: 40px;
-        }
-
-        h2 {
-            color: #e67e22;
-        }
-
-        p {
-            color: #555;
-            font-size: 17px;
-            line-height: 1.8;
-            max-width: 800px;
-            margin: 20px auto;
-        }
-
-        img {
-            width: 400px;
-            height: 400px;
-            object-fit: cover;
-            border-radius: 15px;
-            margin-top: 20px;
-        }
-
-        button {
             background-color: #243b55;
-            color: white;
-            padding: 12px 25px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-
-        footer {
-            background-color: #243b55;
-            color: white;
-            text-align: center;
-            padding: 15px;
-            margin-top: 40px;
         }
     </style>
 </head>
 
 <body>
 
-    <!-- Home Button -->
-    <nav>
-        <a href="index.html" class="home-btn">Home</a>
-    </nav>
+    <div class="container">
 
-    <!-- Home Page -->
-    <div class="content">
+        <h1>Welcome To My Project</h1>
 
-        <h1>My Project</h1>
+        <p>Welcome to our website. Click below to visit Home Page.</p>
 
-        <h2>Hello World!</h2>
-
-        <p>
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-            Nobis, pariatur nostrum perferendis magni laborum autem
-            asperiores maiores natus doloremque vitae, voluptates
-            libero nesciunt rem quos aliquam? Velit maxime nulla natus.
-        </p>
-
-        <button onclick="alert('Welcome to My Project!')">
-            Explore More
-        </button>
-
-        <br>
-
-        <img src="https://images.pexels.com/photos/33672885/pexels-photo-33672885.jpeg"
-             alt="My Project Image">
+        <a href="home.html" class="home-btn">Home</a>
 
     </div>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 My Project. All Rights Reserved.</p>
-    </footer>
-
 </body>
 </html>
+
+
