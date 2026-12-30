@@ -7,57 +7,164 @@
     <title>Welcome - My Project</title>
 
     <style>
-        body {
+        * {
             margin: 0;
+            padding: 0;
+            box-sizing: border-box;
             font-family: Arial, sans-serif;
+        }
+
+        body {
             background-color: #f4f6f9;
-            text-align: center;
         }
 
+        /* Navbar */
+        nav {
+            background-color: #243b55;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: white;
+            font-size: 25px;
+        }
+
+        nav span {
+            color: #f39c12;
+        }
+
+        /* Main Section */
         .container {
-            padding: 120px 20px;
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 50px;
+            flex-wrap: wrap;
+            gap: 35px;
         }
 
-        h1 {
+        .content {
+            max-width: 500px;
+        }
+
+        .content h3 {
+            color: #e67e22;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .content h1 {
             color: #243b55;
-            font-size: 45px;
+            font-size: 48px;
+            margin-bottom: 20px;
         }
 
-        p {
+        .content p {
             color: #555;
-            font-size: 18px;
-            margin: 25px;
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 30px;
         }
 
+        /* Home Button */
         .home-btn {
             display: inline-block;
             background-color: #e67e22;
             color: white;
             text-decoration: none;
             padding: 15px 35px;
-            border-radius: 6px;
+            border-radius: 7px;
             font-size: 18px;
+            transition: 0.3s;
         }
 
         .home-btn:hover {
             background-color: #243b55;
+        }
+
+        /* Image */
+        .container img {
+            width: 420px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 35px 20px;
+                text-align: center;
+            }
+
+            .content h1 {
+                font-size: 36px;
+            }
+
+            .container img {
+                width: 100%;
+                height: 300px;
+            }
+
+            nav {
+                padding: 20px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-    <div class="container">
+    <!-- Navbar -->
+    <nav>
+        <h2>My <span>Project</span></h2>
+    </nav>
 
-        <h1>Welcome To My Project</h1>
+    <!-- Welcome Section -->
+    <section class="container">
 
-        <p>Welcome to our website. Click below to visit Home Page.</p>
+        <div class="content">
 
-        <a href="home.html" class="home-btn">Home</a>
+            <h3>WELCOME TO OUR WEBSITE</h3>
 
-    </div>
+            <h1>Discover Something Amazing!</h1>
+
+            <p>
+                Welcome to My Project. We are here to provide
+                you with an amazing online experience.
+                Explore our website and discover more about
+                our work, services and ideas.
+            </p>
+
+            <a href="home.html" class="home-btn">
+                Visit Home →
+            </a>
+
+        </div>
+
+        <img
+            src="https://images.pexels.com/photos/33672885/pexels-photo-33672885.jpeg"
+            alt="Beautiful Project Welcome Image"
+        >
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Project | All Rights Reserved</p>
+    </footer>
 
 </body>
 </html>
-
-

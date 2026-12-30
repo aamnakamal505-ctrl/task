@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services - My Project</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body { background: #f4f6f9; }
+
+nav {
+    background: #243b55;
+    padding: 22px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 { color: white; }
+nav span { color: orange; }
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+nav a:hover, nav .active { color: orange; }
+
+.heading {
+    text-align: center;
+    padding: 50px 20px 20px;
+}
+
+.heading h1 {
+    color: #243b55;
+    font-size: 40px;
+}
+
+.heading p { color: #555; margin-top: 15px; }
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px #ddd;
+    border-bottom: 4px solid #e67e22;
+}
+
+.card h2 {
+    color: #243b55;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.7;
+}
+
+footer {
+    background: #243b55;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>My <span>Project</span></h2>
+    <div>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<div class="heading">
+    <h1>Our Services</h1>
+    <p>Explore the services we provide for our visitors.</p>
+</div>
+
+<section class="services">
+
+    <div class="card">
+        <h2>Web Design</h2>
+        <p>
+            We create attractive and modern website
+            designs with beautiful layouts.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Web Development</h2>
+        <p>
+            We develop responsive and user-friendly
+            websites using modern technologies.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Creative Ideas</h2>
+        <p>
+            We focus on creative ideas and
+            innovative solutions for projects.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 My Project | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

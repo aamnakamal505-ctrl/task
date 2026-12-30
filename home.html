@@ -2,154 +2,133 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home - My Project</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home - My Project</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
 
-        body {
-            background-color: #f4f6f9;
-        }
+body {
+    background: #f4f6f9;
+}
 
-        nav {
-            background-color: #243b55;
-            padding: 20px 50px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+nav {
+    background: #243b55;
+    padding: 22px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
 
-        nav h2 {
-            color: white;
-        }
+nav h2 { color: white; }
+nav span { color: orange; }
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 25px;
-            font-size: 17px;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
 
-        nav a:hover {
-            color: orange;
-        }
+nav a:hover, nav .active {
+    color: orange;
+}
 
-        .home {
-            display: flex;
-            align-items: center;
-            justify-content: space-around;
-            padding: 70px 50px;
-            flex-wrap: wrap;
-            gap: 30px;
-        }
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 70px 40px;
+    gap: 30px;
+    flex-wrap: wrap;
+}
 
-        .content {
-            max-width: 500px;
-        }
+.content {
+    max-width: 500px;
+}
 
-        .content h1 {
-            color: #243b55;
-            font-size: 45px;
-            margin-bottom: 20px;
-        }
+h1 {
+    color: #243b55;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
 
-        .content h2 {
-            color: #e67e22;
-            margin-bottom: 20px;
-        }
+h2 { color: #e67e22; margin-bottom: 15px; }
 
-        .content p {
-            color: #555;
-            font-size: 17px;
-            line-height: 1.7;
-            margin-bottom: 25px;
-        }
+p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
 
-        button {
-            background-color: #243b55;
-            color: white;
-            padding: 13px 25px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-        }
+img {
+    width: 400px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
 
-        button:hover {
-            background-color: #e67e22;
-        }
+.btn {
+    display: inline-block;
+    background: #e67e22;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
 
-        .home img {
-            width: 400px;
-            height: 400px;
-            object-fit: cover;
-            border-radius: 15px;
-        }
+.btn:hover { background: #243b55; }
 
-        footer {
-            background-color: #243b55;
-            color: white;
-            text-align: center;
-            padding: 20px;
-            margin-top: 30px;
-        }
-    </style>
+footer {
+    background: #243b55;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
 </head>
 
 <body>
 
-    <!-- Navbar -->
-    <nav>
-        <h2>My Project</h2>
+<nav>
+    <h2>My <span>Project</span></h2>
+    <div>
+        <a href="home.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
 
-        <div>
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="services.html">Services</a>
-            <a href="contact.html">Contact</a>
-        </div>
-    </nav>
+<section class="container">
 
-    <!-- Home Section -->
-    <section class="home">
+    <div class="content">
+        <h2>Welcome To Our Website</h2>
+        <h1>Explore Our World</h1>
 
-        <div class="content">
+        <p>
+            Welcome to My Project. We provide a creative
+            and user-friendly online experience. Explore
+            our website and discover our ideas and services.
+        </p>
 
-            <h1>Welcome To My Project</h1>
+        <a href="about.html" class="btn">Learn More</a>
+    </div>
 
-            <h2>Hello World!</h2>
+    <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg"
+         alt="Our Project">
 
-            <p>
-                Lorem ipsum dolor sit amet, consectetur
-                adipisicing elit. Nobis, pariatur nostrum
-                perferendis magni laborum autem asperiores
-                maiores natus doloremque vitae, voluptates
-                libero nesciunt rem quos aliquam? Velit maxime nulla natus.
-            </p>
+</section>
 
-            <button onclick="alert('Welcome to My Project!')">
-                Explore More
-            </button>
-
-        </div>
-
-        <img
-            src="https://images.pexels.com/photos/33672885/pexels-photo-33672885.jpeg"
-            alt="Home Page Image"
-        >
-
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 My Project | All Rights Reserved</p>
-    </footer>
+<footer>
+    <p>© 2026 My Project | All Rights Reserved</p>
+</footer>
 
 </body>
 </html>

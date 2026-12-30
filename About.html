@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - My Project</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body { background: #f4f6f9; }
+
+nav {
+    background: #243b55;
+    padding: 22px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 { color: white; }
+nav span { color: orange; }
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+nav a:hover, nav .active { color: orange; }
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 70px 40px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.content { max-width: 550px; }
+
+h1 {
+    color: #243b55;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+h2 { color: #e67e22; margin-bottom: 15px; }
+
+p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+img {
+    width: 400px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+footer {
+    background: #243b55;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>My <span>Project</span></h2>
+    <div>
+        <a href="home.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section class="container">
+
+    <div class="content">
+        <h2>Who We Are</h2>
+        <h1>About Our Project</h1>
+
+        <p>
+            My Project is a creative website designed
+            to provide useful information and a simple
+            online experience for everyone.
+        </p>
+
+        <p>
+            Our goal is to create a modern, attractive
+            and user-friendly platform where visitors
+            can explore different ideas and information.
+        </p>
+
+        <h2>Our Mission</h2>
+
+        <p>
+            Our mission is to provide quality,
+            creativity and a better experience
+            through our website.
+        </p>
+    </div>
+
+    <img src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg"
+         alt="About Our Team">
+
+</section>
+
+<footer>
+    <p>© 2026 My Project | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
